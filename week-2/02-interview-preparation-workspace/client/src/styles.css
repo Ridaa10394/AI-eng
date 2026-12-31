@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f5f9; color: #1c2030; }
+.app { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+h1 { font-size: 1.4rem; margin: 0; }
+h2 { margin: 0 0 12px; font-size: 1.1rem; }
+h3 { margin: 8px 0; font-size: 1rem; }
+h4 { margin: 10px 0 4px; font-size: 0.85rem; color: #555b73; }
+nav { display: flex; gap: 6px; }
+.tab { background: #e3e6f0; color: #1c2030; }
+.tab.active { background: #3b4cca; color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; align-items: start; }
+.card { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 1px 3px rgba(20, 24, 50, 0.1); }
+form { display: flex; flex-direction: column; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: #333a55; }
+input, select, textarea { font: inherit; padding: 8px 10px; border: 1px solid #c8cddd; border-radius: 6px; background: #fff; }
+button { font: inherit; padding: 8px 14px; border: 0; border-radius: 6px; background: #3b4cca; color: #fff; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+button.secondary { background: #e3e6f0; color: #1c2030; }
+.row { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; margin-bottom: 8px; }
+.picker { margin-bottom: 16px; max-width: 420px; }
+.list { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
+.item { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 10px; border: 1px solid #e0e3ee; border-radius: 8px; }
+.item.selected { border-color: #3b4cca; background: #f0f2ff; }
+.badge { font-size: 0.72rem; background: #e3e6f0; padding: 2px 8px; border-radius: 10px; }
+.muted { color: #6a7090; font-size: 0.85rem; }
+.error { color: #b3261e; margin: 4px 0; }
+pre { white-space: pre-wrap; word-break: break-word; font: inherit; background: #f7f8fc; padding: 10px; border-radius: 6px; margin: 0; }
+.feedback, .review, .set { margin-top: 14px; padding-top: 12px; border-top: 1px solid #e0e3ee; }
