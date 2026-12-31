@@ -1,0 +1,20 @@
+{
+  "name": "smart-expense-assistant",
+  "version": "1.0.0",
+  "description": "AI expense assistant with deterministic multi-tool calculations",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.7",
+    "@langchain/openai": "^1.5.8",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.16",
+    "zod": "^4.6.7"
+  }
+}
